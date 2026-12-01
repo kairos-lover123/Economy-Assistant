@@ -1,9 +1,9 @@
 # Economy Assistant Terms of Service
 
 **Effective Date:** November 2, 2026  
-**Last Updated:** November 2, 2026
+**Last Updated:** December 1, 2026
 
-These Terms of Service ("Terms") govern the use of **Economy Assistant** ("the Bot"), a private, multifunctional Discord application operated for the **The Spike Cross Discord server** ("the Server").
+These Terms of Service ("Terms") govern the use of **Economy Assistant** ("the Bot"), a private, multifunctional Discord application operated for **The Spike Cross Discord server** ("the Server").
 
 Economy Assistant provides multiplayer Mafia gameplay, player progression, virtual economy management, cosmetic customization, role management, moderation tools, automated AFK notifications, and administrative utilities.
 
@@ -30,6 +30,8 @@ Its primary features include:
 - Player reporting and moderation utilities.
 - Administrative configuration and permission management.
 - Authorized channel-history exports.
+- Self-service personal data deletion.
+- Privacy Policy access through Bot commands and privacy-related interactions.
 - Additional community games and interactive utilities.
 
 The Bot may be modified, expanded, or have existing features removed as the Server develops.
@@ -38,7 +40,7 @@ Economy Assistant is independently operated and is not affiliated with, endorsed
 
 ## 2. Server Availability and Authorized Use
 
-Economy Assistant is intended exclusively for use within the **The Spike Cross Discord server**.
+Economy Assistant is intended exclusively for use within **The Spike Cross Discord server**.
 
 The Bot is not publicly offered as a general-purpose Discord application.
 
@@ -697,7 +699,31 @@ The Privacy Policy explains:
 - Third-party integrations.
 - User privacy rights and contact procedures.
 
-Users should review the Privacy Policy to understand how their information is handled.
+### Privacy Policy Availability
+
+The Privacy Policy is accessible through the Bot's `/help` command and the prefix `help` command, where it is provided as a clickable **Privacy Policy** field.
+
+A direct link is also provided in the confirmation prompt and deletion-completion response for `/delete-my-data`.
+
+Privacy Policy:
+
+https://github.com/kairos-lover123/Economy-Assistant/blob/main/PP.md
+
+### Self-Service Data Deletion
+
+Members may request deletion of eligible personal information through the `/delete-my-data` command.
+
+The command presents a private confirmation prompt and requires explicit confirmation before deletion is performed.
+
+Deletion may permanently remove player statistics, progression, inventories, cosmetics, eligible purchase history, AFK information, and other account-associated records.
+
+Certain information may remain stored where necessary for active restrictions, anti-abuse protections, open moderation cases, unresolved transactions, or other legitimate purposes.
+
+Self-service deletion does not automatically remove information held outside the Bot's direct control, including original Discord messages, previously downloaded exports, backups, and separately retained evidence.
+
+The exact deletion process, retained information, limitations, and available privacy requests are described in the Privacy Policy.
+
+Users may contact Server administration for additional deletion requests, access requests, corrections, or review of retained information.
 
 Personal information will be processed in accordance with applicable data-protection law.
 
@@ -727,7 +753,9 @@ Losing access to the Bot or Server may prevent users from accessing previously e
 
 Certain stored records may remain where necessary for lawful administrative purposes, security, abuse prevention, or compliance obligations.
 
-Personal data deletion requests remain governed by the Privacy Policy and applicable law.
+Termination of access does not automatically constitute a request for personal data deletion. Members wishing to remove eligible saved information must use `/delete-my-data` or contact Server administration.
+
+Data deletion requests remain subject to the retention limitations and procedures described in the Privacy Policy.
 
 ## 25. Limitation of Liability
 
@@ -778,6 +806,8 @@ The effective date at the beginning of the document identifies the current versi
 
 Where appropriate or legally required, material changes will be communicated to users.
 
+The Privacy Policy is maintained separately and may be updated independently to reflect changes to data processing, storage, deletion functionality, and applicable privacy requirements.
+
 Continued voluntary use of the Bot after updated Terms become effective may constitute acceptance of the revised Terms to the extent permitted by applicable law.
 
 ## 28. Severability
@@ -788,7 +818,7 @@ An unenforceable provision will not automatically invalidate the entire agreemen
 
 ## 29. Contact
 
-Questions, concerns, feedback, or requests relating to Economy Assistant or these Terms should be directed to the **The Spike Cross Discord server administration**.
+Questions, concerns, feedback, or requests relating to Economy Assistant or these Terms should be directed to **The Spike Cross Discord server administration**.
 
 Official Server page:
 
